@@ -152,5 +152,33 @@
     "score": 78,
     "count": 1,
     "text": "“FEBRUARY 20"
+  },
+  "658f28c3bb5ac59fb5f40c8f85d3631ecdd8995652d5e46f06c6308c6506904b": {
+    "month": 4,
+    "day": 11,
+    "score": 89,
+    "count": 1,
+    "text": "APRIL 11\n"
+  },
+  "43659370c134559cc569f11ac709a5c7729dde7f929c3241d5f5a0c27929e126": {
+    "month": 4,
+    "day": 4,
+    "score": 83,
+    "count": 3,
+    "text": "a APRIL 4TH"
+  },
+  "be85e388d9865d8749d74c010612997ec38067580b3b0e79cea098043adf0581": {
+    "month": 4,
+    "day": 24,
+    "score": 94,
+    "count": 3,
+    "text": "APRIL 24TH"
+  },
+  "933ba719f20944b5395cee56476281cffe2e64065199b8837e22a97043e44589": {
+    "month": 4,
+    "day": 25,
+    "score": 74,
+    "count": 2,
+    "text": "V4 APRIL 25"
   }
 }
